@@ -1,16 +1,41 @@
-# weather_app
+# Weather App (Flutter)
 
-A new Flutter project.
+A Flutter weather application that fetches real-time weather data from an API and displays current conditions and forecast information with a clean UI.
 
-## Getting Started
+## Features
+- Real-time weather updates
+- Displays temperature, humidity, and conditions
+- Fetches data using REST API
+- Simple and user-friendly UI
+- Error handling for network issues
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- REST API
+- JSON Parsing
+- HTTP package
 
-A few resources to get you started if this is your first Flutter project:
+## API Used
+OpenWeather API:
+https://api.openweathermap.org
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Project Structure
+lib/
+│
+├── weather_screen.dart
+├── api_service.dart
+└── weather_model.dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+1. Get API key from OpenWeather
+2. Add API key in code
+3. Run commands:
+   flutter pub get
+   flutter run
+
+## Learning Outcomes
+- Working with REST APIs
+- Parsing JSON data
+- Async programming in Flutter
+- UI design in Flutter
